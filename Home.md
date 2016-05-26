@@ -8,5 +8,5 @@ To test this project:
 
 3. From terminal:
 
-    cd <local_path_to_repo>
+    cd local_path_to_repo
     snapshot
